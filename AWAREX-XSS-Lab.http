@@ -1,0 +1,6 @@
+@AWAREX_XSS_Lab_HostAddress = http://localhost:5213
+
+GET {{AWAREX_XSS_Lab_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
